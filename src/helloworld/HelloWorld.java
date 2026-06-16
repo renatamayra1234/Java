@@ -14,7 +14,9 @@ public class HelloWorld {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("Olá mundo!");
+        if(1==1){
+        System.out.println("Um é igual a um");
+    }
     }
     
 }
